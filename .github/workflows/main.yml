@@ -14,7 +14,8 @@ env:
 jobs:
   build:
     name: Build
-    runs-on: macos-latest
+    # Intel runner: arm64 macOS runners were not available (job never acquired).
+    runs-on: macos-15-intel
     env:
       JOB_TYPE: BUILD
     steps:
@@ -25,7 +26,12 @@ jobs:
           path: MacKernelSDK
       - name: CI Bootstrap
         run: |
-          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1
+          ls -d /Applications/Xcode*.app
+          XV=$(ls -d /Applications/Xcode_*.app | sed -E 's|.*/Xcode_([0-9.]+)\.app|\1|' | grep -E '^[0-9]+(\.[0-9]+)+$' | sort -V | tail -1)
+          echo "Using Xcode ${XV}"
+          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
+          src=$(echo "$src" | sed -E "s/^  XCODE_VERSION=\"[0-9.]+\"/  XCODE_VERSION=\"${XV}\"/")
+          eval "$src" || exit 1
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
