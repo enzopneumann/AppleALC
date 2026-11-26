@@ -11130,6 +11130,42 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Senary SN6180 - Positivo VAIO FE16 - Windows pin table</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>AWccQAFnHRABZx4hAWcfAwF3HBABdx0BAXceFwF3H5EBlxwwAZcdEAGXHqEBlx8DAaccUAGnHTEBpx6nAacflQF3DAIBZwwCAZcHJAGnByQ=</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>21</integer>
+					<key>WakeConfigData</key>
+					<data>AXcMAgFnDAIBlwckAacHJA==</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Senary SN6180 - Positivo VAIO FE16 - Windows pin table + Senary combo-jack verbs</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>AWccQAFnHRABZx4hAWcfAwF3HBABdx0BAXceFwF3H5EBlxwwAZcdEAGXHqEBlx8DAaccUAGnHTEBpx6nAacflQF3DAIBZwwCAZcHJAGnByQBxPDzAcOQAAHEwIQ=</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>22</integer>
+					<key>WakeConfigData</key>
+					<data>AXcMAgFnDAIBlwckAacHJAHE8PMBw5AAAcTAhA==</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
