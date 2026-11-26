@@ -28,6 +28,22 @@
 				<key>Path</key>
 				<string>layout22.xml.zlib</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Senary SN6180 - Positivo VAIO FE16 - speaker + headphone paired (auto switch)</string>
+				<key>Id</key>
+				<integer>23</integer>
+				<key>Path</key>
+				<string>layout23.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Senary SN6180 - Positivo VAIO FE16 - headphone without jack sense (manual switch)</string>
+				<key>Id</key>
+				<integer>24</integer>
+				<key>Path</key>
+				<string>layout24.xml.zlib</string>
+			</dict>
 		</array>
 		<key>Platforms</key>
 		<array>
@@ -46,6 +62,22 @@
 				<integer>22</integer>
 				<key>Path</key>
 				<string>Platforms22.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Senary SN6180 - Positivo VAIO FE16 - speaker + headphone paired (auto switch)</string>
+				<key>Id</key>
+				<integer>23</integer>
+				<key>Path</key>
+				<string>Platforms23.xml.zlib</string>
+			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>Senary SN6180 - Positivo VAIO FE16 - headphone without jack sense (manual switch)</string>
+				<key>Id</key>
+				<integer>24</integer>
+				<key>Path</key>
+				<string>Platforms24.xml.zlib</string>
 			</dict>
 		</array>
 	</dict>

@@ -11166,6 +11166,42 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Senary SN6180 - Positivo VAIO FE16 - speaker + headphone paired (auto switch)</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>AWccHwFnHRABZx4hAWcfAwF3HBABdx0BAXceFwF3H5ABlxwwAZcdEAGXHqEBlx8DAaccUAGnHTEBpx6nAacflQF3DAIBZwwCAZcHJAGnByQ=</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>23</integer>
+					<key>WakeConfigData</key>
+					<data>AXcMAgFnDAIBlwckAacHJA==</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Senary SN6180 - Positivo VAIO FE16 - headphone without jack sense (manual switch)</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>AWccIAFnHREBZx4hAWcfAwF3HBABdx0BAXceFwF3H5ABlxwwAZcdEAGXHqEBlx8DAaccUAGnHTEBpx6nAacflQF3DAIBZwwCAZcHJAGnByQ=</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>24</integer>
+					<key>WakeConfigData</key>
+					<data>AXcMAgFnDAIBlwckAacHJA==</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
