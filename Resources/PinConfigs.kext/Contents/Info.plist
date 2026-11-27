@@ -11202,6 +11202,42 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Senary SN6180 - Positivo VAIO FE16 - speaker only (headphone pin off)</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>AWcc8AFnHREBZx4RAWcfQQF3HBABdx0BAXceFwF3H5EBlxwwAZcdEAGXHqEBlx8DAaccUAGnHTEBpx6nAacflQF3DAIBZwwCAZcHJAGnByQ=</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>25</integer>
+					<key>WakeConfigData</key>
+					<data>AXcMAgFnDAIBlwckAacHJA==</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>AFGLowPowerState</key>
+					<data>AwAAAA==</data>
+					<key>Codec</key>
+					<string>Senary SN6180 - Positivo VAIO FE16 - speaker and headphone as separate outputs</string>
+					<key>CodecID</key>
+					<integer>351346897</integer>
+					<key>ConfigData</key>
+					<data>AWccQAFnHRABZx4hAWcfAwF3HBABdx0BAXceFwF3H5EBlxwwAZcdEAGXHqEBlx8DAaccUAGnHTEBpx6nAacflQF3DAIBZwwCAZcHJAGnByQ=</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>26</integer>
+					<key>WakeConfigData</key>
+					<data>AXcMAgFnDAIBlwckAacHJA==</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
 			</array>
 			<key>IOClass</key>
 			<string>AppleALC</string>
